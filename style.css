@@ -1,0 +1,80 @@
+/* Google Font Setup */
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  color: rgb(49, 46, 46);
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #ffefd5;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  color: black;
+  font-size: 2.2rem;
+}
+
+header p {
+  color: black;
+  font-size: 2.2rem;
+}
+
+/* Gallery Section */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+/* Recipe Cards */
+.card {
+  background: wheat;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transfrom 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  width: 100px;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card h3 {
+  color: black;
+  margin: 1rem 0 0.5rem;
+}
+
+.card p {
+  padding: 0 1rem 1rem;
+  color: green;
+  font-size: 0.95rem;
+}
+
+/* Hover Effects */
+.card:hover {
+  transform: translate(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: whitesmoke;
+  font-size: 1.1rem;
+}
